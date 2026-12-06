@@ -27,9 +27,3 @@ statusMessage = "Running Codex validation"
 timeout = 180
 type = "command"
 
-[mcp_servers.bun]
-args = ["-y", "mcp-bun@latest"]
-command = "bunx"
-
-[mcp_servers.bun.env]
-DISABLE_NOTIFICATIONS = "true"
